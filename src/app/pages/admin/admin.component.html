@@ -1,0 +1,32 @@
+<div class="wrap">
+  <div class="top">
+    <h1>Admin</h1>
+    <a class="btn" routerLink="/admin/new">+ Add Artwork</a>
+  </div>
+
+  <table class="table">
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Artist</th>
+        <th>Year</th>
+        <th style="width: 180px;">Actions</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let a of artworks">
+        <td>{{ a.title }}</td>
+        <td>{{ a.artist }}</td>
+        <td>{{ a.year }}</td>
+        <td class="actions">
+          <a class="link" [routerLink]="['/admin/edit', a.id]">Edit</a>
+         <button class="danger" (click)="delete(a.id)">Delete</button>
+
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <a class="back" routerLink="/gallery">← Back to Gallery</a>
+</div>

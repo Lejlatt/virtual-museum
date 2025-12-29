@@ -1,0 +1,26 @@
+<div class="page">
+  <div class="controls">
+    <input placeholder="Search artworks..." [(ngModel)]="search" />
+
+    <select [(ngModel)]="category">
+      <option *ngFor="let c of categories" [value]="c">{{ c }}</option>
+    </select>
+  </div>
+
+  <div class="grid">
+    <a class="card" *ngFor="let art of filtered"
+       [routerLink]="['/art', art.id]">
+
+      <img [src]="art.images[0]" />
+
+      <div class="info">
+        <h3>{{ art.title }}</h3>
+        <p>{{ art.artist }} • {{ art.year }}</p>
+      </div>
+    </a>
+  </div>
+
+  <p class="empty" *ngIf="filtered.length === 0">
+    No artworks found.
+  </p>
+</div>

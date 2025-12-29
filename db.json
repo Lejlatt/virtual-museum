@@ -1,0 +1,104 @@
+{
+  "artworks": [
+    {
+      "id": 1,
+      "title": "The Starry Night",
+      "artist": "Vincent van Gogh",
+      "year": 1889,
+      "category": "Post-Impressionism",
+      "tags": ["night", "stars", "oil"],
+      "description": "A swirling night sky over Saint-Rémy.",
+      "images": ["/images/starry-1.webp"]
+    },
+    {
+      "id": 2,
+      "title": "Sunflowers",
+      "artist": "Vincent van Gogh",
+      "year": 1888,
+      "category": "Post-Impressionism",
+      "tags": ["flowers", "yellow", "still-life"],
+      "description": "A famous still life of sunflowers.",
+      "images": ["/images/sunflowers-1.webp", "/images/sunflowers-2.jpg"]
+    },
+    {
+      "id": 3,
+      "title": "The Persistence of Memory",
+      "artist": "Salvador Dalí",
+      "year": 1931,
+      "category": "Surrealism",
+      "tags": ["time", "clocks", "surreal"],
+      "description": "Melting clocks in a dreamlike landscape.",
+      "images": ["/images/memory-1.jpg", "/images/memory-2.jpg"]
+    },
+    {
+      "id": 4,
+      "title": "Mona Lisa",
+      "artist": "Leonardo da Vinci",
+      "year": 1503,
+      "category": "Renaissance",
+      "tags": ["portrait", "smile"],
+      "description": "The most famous portrait in the world.",
+      "images": ["/images/mona-1.webp", "/images/mona-2.webp"]
+    },
+    {
+      "id": 5,
+      "title": "Girl with a Pearl Earring",
+      "artist": "Johannes Vermeer",
+      "year": 1665,
+      "category": "Baroque",
+      "tags": ["portrait", "pearl"],
+      "description": "A tronie featuring a girl wearing a pearl earring.",
+      "images": ["/images/pearl-1.jpg", "/images/pearl-2.jpg"]
+    },
+    {
+      "id": 6,
+      "title": "The Scream",
+      "artist": "Edvard Munch",
+      "year": 1893,
+      "category": "Expressionism",
+      "tags": ["anxiety", "expression"],
+      "description": "An iconic image of existential fear.",
+      "images": ["/images/scream-1.webp", "/images/scream-2.jpg"]
+    },
+    {
+      "id": 7,
+      "title": "Guernica",
+      "artist": "Pablo Picasso",
+      "year": 1937,
+      "category": "Cubism",
+      "tags": ["war", "political", "monochrome"],
+      "description": "A powerful anti-war painting.",
+      "images": ["/images/guernica-1.jpg", "/images/guernica-2.jpg"]
+    },
+    {
+      "id": 8,
+      "title": "American Gothic",
+      "artist": "Grant Wood",
+      "year": 1930,
+      "category": "Regionalism",
+      "tags": ["america", "portrait"],
+      "description": "A farmer and his daughter standing before their house.",
+      "images": ["/images/gothic-1.jpeg", "/images/gothic-2.webp"]
+    },
+    {
+      "id": 9,
+      "title": "The Last Supper",
+      "artist": "Leonardo da Vinci",
+      "year": 1498,
+      "category": "Renaissance",
+      "tags": ["religion", "biblical"],
+      "description": "Jesus and his disciples at the Last Supper.",
+      "images": ["/images/supper-1.avif", "/images/supper-2.jpeg"]
+    },
+    {
+      "id": 10,
+      "title": "The Birth of Venus",
+      "artist": "Sandro Botticelli",
+      "year": 1486,
+      "category": "Renaissance",
+      "tags": ["mythology", "venus"],
+      "description": "Venus emerging from the sea on a shell.",
+      "images": ["/images/venus-1.webp", "/images/venus-2.jpeg", "/images/venus-3.jpg"]
+    }
+  ]
+}

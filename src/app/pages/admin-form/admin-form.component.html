@@ -1,0 +1,39 @@
+<div class="wrap">
+  <div class="top">
+    <h1>{{ isEdit ? 'Edit Artwork' : 'Add Artwork' }}</h1>
+    <a class="link" routerLink="/admin">Back</a>
+  </div>
+
+  <div class="card">
+    <label>Title</label>
+    <input [(ngModel)]="form.title" />
+
+    <label>Artist</label>
+    <input [(ngModel)]="form.artist" />
+
+    <div class="row2">
+      <div>
+        <label>Year</label>
+        <input type="number" [(ngModel)]="form.year" />
+      </div>
+
+      <div>
+        <label>Category</label>
+        <input [(ngModel)]="form.category" />
+      </div>
+    </div>
+
+    <label>Description</label>
+    <textarea rows="3" [(ngModel)]="form.description"></textarea>
+
+    <label>Tags (comma separated)</label>
+    <input [(ngModel)]="tagsText" placeholder="portrait, oil, renaissance" />
+
+    <label>Images (one per line)</label>
+    <textarea rows="6" [(ngModel)]="imagesText" placeholder="/images/mona-1.webp&#10;/images/mona-2.webp"></textarea>
+
+    <button class="btn" (click)="save()">
+      {{ isEdit ? 'Save Changes' : 'Create Artwork' }}
+    </button>
+  </div>
+</div>

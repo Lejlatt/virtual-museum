@@ -1,0 +1,43 @@
+<div class="details" *ngIf="a as art">
+  <a routerLink="/gallery" class="back">← Back to Gallery</a>
+
+  <div class="header">
+    <h1>{{ art.title }}</h1>
+    <div class="sub">{{ art.artist }} · {{ art.year }}</div>
+  </div>
+
+  <div class="layout">
+    <!-- LEFT -->
+    <div class="image-panel">
+      <img class="mainImg" [src]="selectedImage" [alt]="art.title">
+
+      <div class="thumbs" *ngIf="art.images && art.images.length">
+        <img
+          *ngFor="let img of art.images"
+          [src]="img"
+          (click)="select(img)"
+          [class.active]="img === selectedImage"
+          alt=""
+        >
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="info-panel">
+      <div class="card desc">
+        {{ art.description }}
+      </div>
+
+      <div class="card meta">
+        <div><strong>Category:</strong> {{ art.category }}</div>
+
+        <div>
+          <strong>Tags:</strong>
+          <div class="tags">
+            <span class="tag" *ngFor="let t of art.tags">{{ t }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

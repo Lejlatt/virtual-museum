@@ -1,0 +1,187 @@
+/* ==============================
+   GLOBAL CANVAS
+================================ */
+.details {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 48px 48px 80px;
+  background: #f6f7f9;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont;
+  color: #111;
+}
+
+/* ==============================
+   BACK NAV
+================================ */
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #555;
+  text-decoration: none;
+  margin-bottom: 28px;
+}
+
+.back:hover {
+  color: #000;
+}
+
+/* ==============================
+   HEADER
+================================ */
+.header {
+  margin-bottom: 36px;
+}
+
+.header h1 {
+  font-size: 42px;
+  font-weight: 900;
+  letter-spacing: -0.8px;
+  margin: 0;
+}
+
+.sub {
+  margin-top: 6px;
+  font-size: 15px;
+  color: #777;
+}
+
+/* ==============================
+   MAIN LAYOUT
+================================ */
+.layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 48px;
+}
+
+/* ==============================
+   IMAGE PANEL
+================================ */
+.image-panel {
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 24px;
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.08),
+    0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.mainImg {
+  width: 100%;
+  max-height: 460px;
+  object-fit: contain;
+  border-radius: 16px;
+  background: #f2f3f6;
+}
+
+/* ==============================
+   THUMBNAILS
+================================ */
+.thumbs {
+  display: flex;
+  gap: 14px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+
+.thumbs img {
+  width: 92px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: all 0.25s ease;
+  border: 2px solid transparent;
+}
+
+.thumbs img:hover {
+  opacity: 1;
+  transform: translateY(-4px);
+}
+
+.thumbs img.active {
+  opacity: 1;
+  border-color: #000;
+}
+
+/* ==============================
+   INFO PANEL
+================================ */
+.info-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+/* ==============================
+   CARD BASE
+================================ */
+.card {
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 26px;
+  box-shadow:
+    0 12px 28px rgba(0, 0, 0, 0.07);
+}
+
+/* ==============================
+   DESCRIPTION
+================================ */
+.desc {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #333;
+}
+
+/* ==============================
+   META DATA
+================================ */
+.meta {
+  display: grid;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.meta strong {
+  font-weight: 600;
+  color: #000;
+}
+
+/* ==============================
+   TAGS
+================================ */
+.tags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.tag {
+  font-size: 12px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #111, #333);
+  color: white;
+  letter-spacing: 0.4px;
+}
+
+/* ==============================
+   RESPONSIVE
+================================ */
+@media (max-width: 1100px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .header h1 {
+    font-size: 30px;
+  }
+
+  .details {
+    padding: 32px 20px 60px;
+  }
+}

@@ -1,0 +1,15 @@
+.wrap { max-width: 1100px; margin: 0 auto; padding: 22px 20px; }
+.top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+h1 { margin: 0; }
+
+.btn { text-decoration: none; background: #111; color: #fff; padding: 10px 12px; border-radius: 10px; }
+
+.table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #ededf0; border-radius: 14px; overflow: hidden; }
+th, td { padding: 12px; border-bottom: 1px solid #ededf0; text-align: left; }
+thead { background: #fafafa; }
+
+.actions { display: flex; gap: 10px; align-items: center; }
+.link { text-decoration: none; color: #111; border: 1px solid #ededf0; padding: 7px 10px; border-radius: 10px; background: #fff; }
+.danger { border: none; padding: 8px 10px; border-radius: 10px; background: #ffeded; cursor: pointer; }
+
+.back { display: inline-block; margin-top: 14px; text-decoration: none; color: #111; }

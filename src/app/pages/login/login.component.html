@@ -1,0 +1,14 @@
+<div class="wrap">
+  <div class="card">
+    <h1>Admin Login</h1>
+
+    <input placeholder="Username" [(ngModel)]="username" />
+    <input placeholder="Password" type="password" [(ngModel)]="password" />
+
+    <button (click)="submit()">Login</button>
+
+    <p class="error" *ngIf="error">{{ error }}</p>
+
+    <p class="hint">Use <b>admin / admin</b></p>
+  </div>
+</div>
